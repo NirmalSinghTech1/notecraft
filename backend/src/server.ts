@@ -5,6 +5,7 @@ import express, {
   type NextFunction,
 } from "express";
 import dotenv from "dotenv";
+import cors from 'cors';
 
 import notesRoutes from "./Routes/NotesRouter.ts";
 import connectDB from "./config/db.js";
@@ -14,6 +15,7 @@ dotenv.config();
 const app: Express = express();
 
 app.use(express.json());
+app.use(cors())
 app.use("/api/notes", notesRoutes);
 app.use(errorHandler);
 

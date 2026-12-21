@@ -1,0 +1,22 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+@import "tailwindcss";
+
+@utility bg-theme {
+  background:
+    radial-gradient(at 90% 0%, rgba(20, 184, 166, 0.2), transparent 40%),
+    radial-gradient(at 0% 100%, rgba(124, 58, 237, 0.25), transparent 45%),
+    #101222;
+}
+
+
+
+@theme {
+  --font-inter: "Inter", sans-serif;
+
+  --color-theme-primary: #7C3AED;
+  --color-theme-light: #A855F7;
+  --color-theme-dark: #5B21F0;
+
+  --color-primary: #F8FAFC;
+  --color-secondary: #C4C3D2;
+}
